@@ -32,7 +32,7 @@ Electronをいじりたいので、入れていろいろしました
 [結局のところ node.js をサーバーにインストールするにはどうやればいいのか？](http://moro-archive.hatenablog.com/entry/2015/07/27/225747)
 
 ```
-[root@sheratan ~]#　yum install nodejs np, --enablerepo=epel
+[root@sheratan ~]#　yum install nodejs npm --enablerepo=epel
 
 ＜なんかいっぱい出てくる＞
 
